@@ -6,6 +6,7 @@ import { ToastProvider } from "@/context/toast-context";
 import { WalletProvider } from '@/components/solana/WalletProvider';
 import "@/ai/genkit"; // Initialize Genkit
 import Script from "next/script";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -41,6 +42,7 @@ export default function RootLayout({
                         </ToastProvider>
                     </AppStateProvider>
                 </WalletProvider>
+                <SpeedInsights />
             </body>
         </html>
     );
